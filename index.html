@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cozy Cabin Cider</title>
+<meta name="claude:search" content="A recipe card for Cozy Cabin Cider, a hot spiked apple cider with ginger bourbon, brown sugar syrup and cinnamon. Pick how many mugs you are making and the ingredient amounts and warming time update. Orange page with an illustrated steaming glass mug. Also known as a hot cider cocktail or drink recipe.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chelsea+Market&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--top:light-dark(#f0a030,#6e2c0c);--bg:light-dark(#fff,#24110a);--ink:light-dark(#2d1208,#ffeedd);--low:light-dark(#8e1730,#5c0f20);--acc:light-dark(#8e1730,#ffb35c);--line:light-dark(#e6d5c8,#50301f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Chelsea Market",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,7vw,52px)}h2{font-size:28px;margin-bottom:14px}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1080px;margin:auto}
+.top{overflow:hidden;background:var(--top);padding-block:28px 0}
+.top .in>div{position:relative;z-index:1}.top .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.top p{margin-top:14px}.top svg{overflow:visible;display:block;width:100%;max-height:400px}
+.step{display:flex;align-items:center;gap:12px;margin:24px 0 72px}
+.step output{font:400 30px/1 "Chelsea Market",Georgia,serif;min-width:4.6em;text-align:center}
+button{width:48px;height:48px;border:0;border-radius:50%;background:#2d1208;color:#fff;font:600 26px/1 Figtree,sans-serif;cursor:pointer}
+button:disabled{opacity:.35;cursor:default}button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px}
+ul{list-style:none;margin:0;padding:0}
+.ing li{display:grid;grid-template-columns:7.4em minmax(0,1fr);gap:14px;padding:13px 0;border-top:1px solid var(--line);align-items:baseline}
+.ing b{font-size:22px;color:var(--acc);line-height:1.2}.ing small{display:block;font-size:14px;font-weight:400;color:var(--ink)}
+ol{margin:0;padding-left:1.4em}ol li{padding:0 0 14px 6px}ol li::marker{font-weight:700;color:var(--acc)}
+.low{background:var(--low);color:#fff}
+.low .two{grid-template-columns:repeat(2,minmax(0,1fr))}.low li{padding:0 0 12px}
+.src{margin-top:28px;font-size:14px}
+@media(max-width:640px){.two,.low .two{grid-template-columns:minmax(0,1fr);gap:36px}.top .in{grid-template-columns:minmax(0,1fr);gap:0}.top svg{max-height:270px}.step{margin-bottom:8px}}
+</style></head><body>
+<header class="band top"><div class="in"><div>
+<h1>Cozy Cabin Cider</h1>
+<p>Hot apple cider with ginger bourbon, brown sugar and a cinnamon stick.</p>
+<div class="step"><button id="less" aria-label="One fewer mug">−</button><output id="n" aria-live="polite">1 mug</output><button id="more" aria-label="One more mug">+</button></div>
+</div>
+<svg viewBox="0 0 440 400" role="img" aria-label="A steaming glass mug of cider with a cinnamon stick and an apple">
+<defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d9691a"/><stop offset="1" stop-color="#96330c"/></linearGradient><clipPath id="g"><path d="M112 128h176l-12 222q-2 18-20 18H144q-18 0-20-18z"/></clipPath></defs>
+<path d="M-3000 352h7000v60H-3000z" fill="#5a2410"/><path d="M-3000 352h7000v7H-3000z" fill="#7d3718"/>
+<g fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="11" stroke-linecap="round"><path d="M150 92c-20-24 20-38 0-66"/><path d="M200 82c-20-24 20-40 0-70"/></g>
+<path d="M60 372h330q-20 16-160 16T60 372" fill="#34130a"/>
+<path d="M284 172h30q48 0 44 62t-58 66l-22 0" fill="none" stroke="#fff3e2" stroke-width="20"/>
+<path d="M104 118h192l-13 234q-2 24-26 24H143q-24 0-26-24z" fill="#fff3e2"/>
+<g clip-path="url(#g)"><path d="M100 128h200v250H100z" fill="#ffd89a"/><path d="M100 162h200v220H100z" fill="url(#c)"/><path d="M236 162h70v220h-82z" fill="#6f2207" opacity=".4"/><ellipse cx="200" cy="163" rx="92" ry="11" fill="#f09a3e"/><path d="M130 184h15l9 156h-14z" fill="#fff" opacity=".4"/></g>
+<g transform="rotate(20 246 120)"><path d="M232 36h28v142h-28z" fill="#8a4217"/><path d="M247 36h13v142h-13z" fill="#5f2a0d"/><ellipse cx="246" cy="36" rx="14" ry="6" fill="#b96a34"/><path d="M239 37q7-6 13 0" fill="none" stroke="#5f2a0d" stroke-width="3"/></g>
+<path d="M368 292c-18-13-48-5-48 32 0 34 22 54 36 54 6 0 8-3 13-3s8 3 14 3c15 0 37-21 37-54 0-37-34-46-52-32" fill="#b51d34"/><path d="M390 288c18 24 12 66-14 88 4 1 6 2 8 2 15 0 37-21 37-54 0-24-14-35-31-36" fill="#7d1024"/><path d="M368 296q0-20 11-32" fill="none" stroke="#4a1d0c" stroke-width="6" stroke-linecap="round"/><path d="M374 280q12-22 36-16-8 22-36 16" fill="#5f7d24"/><path d="M334 312q3-12 14-14" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="6" stroke-linecap="round"/>
+</svg></div></header>
+<main class="band"><div class="in two">
+<section><h2>Ingredients</h2><ul class="ing" id="ing"></ul></section>
+<section><h2>Make it</h2><ol>
+<li>Put the cider and cinnamon in a pot over medium-low heat.</li>
+<li>Warm for <b id="t"></b>, until it steams with small bubbles at the edges. Don't let it boil.</li>
+<li>Meanwhile, fill each mug with hot water to warm it, then empty it.</li>
+<li>Take the pot off the heat, then stir in the bourbon and syrup. Simmering bourbon dulls its flavor.</li>
+<li>Pour into the mugs and add a cinnamon stick.</li></ol></section>
+</div></main>
+<section class="band low"><div class="in"><div class="two">
+<div><h2>Brown sugar syrup</h2><p>Stir ½ cup brown sugar and ½ cup water over medium heat for 2–3 minutes, until the sugar dissolves. Let it cool. Makes enough for about 10 mugs and keeps 2–3 weeks in the fridge.</p></div>
+<div><h2>Adjust to taste</h2><ul>
+<li><b>Less sweet:</b> start with half the syrup, or add a squeeze of lemon.</li>
+<li><b>More spice:</b> simmer the cider very gently with the cinnamon for 10–15 minutes.</li>
+<li><b>No ginger bourbon:</b> use regular bourbon and simmer 2–3 thin slices of fresh ginger in the cider.</li></ul></div></div>
+<p class="src">Ingredients come from a bar menu. Amounts and times are estimates, not the bar's own recipe.</p></div></section>
+<script>{
+const $=i=>document.getElementById(i),fr=x=>{const w=Math.floor(x),f=['','¼','½','¾'][Math.round((x-w)*4)];return (w||'')+f};
+let n=1;
+const draw=()=>{const s=n<2?1:Math.ceil(n/2),c=x=>fr(x)+(x>1?' cups':' cup');
+$('n').textContent=n+(n>1?' mugs':' mug');$('less').disabled=n<2;$('more').disabled=n>9;
+$('t').textContent=n<3?'5–7 minutes':n<6?'10–15 minutes':'15–20 minutes';
+$('ing').innerHTML=[[6*n+' oz',c(n*.75),'Apple cider, cloudy and unfiltered if you can'],[2*n+' oz',c(n*.25),'Virgil Kaine ginger bourbon'],[fr(n/2)+' oz',n+' tbsp','Brown sugar simple syrup'],[s+(s>1?' sticks':' stick'),'',n>1?'Cinnamon for the pot, plus one for each mug if you like':'Cinnamon, moved from the pot to the mug']].map(([a,b,d])=>`<li><b>${a}${b&&`<small>${b}</small>`}</b><span>${d}</span></li>`).join('')};
+$('less').onclick=()=>{if(n>1)n--;draw()};$('more').onclick=()=>{if(n<10)n++;draw()};
+draw();const h=window.claude?.hot;h?.snapshot?.(()=>({n}));h?.ready?.(d=>{if(d?.n>=1&&d.n<=10){n=d.n;draw()}});
+}</script></body></html>
